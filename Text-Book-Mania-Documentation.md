@@ -1,4 +1,3 @@
-![](https://raw.githubusercontent.com/textbookmania/RoyalBlue/master/app/public/images/logged_in.JPG)
 
 ## Installation
 
