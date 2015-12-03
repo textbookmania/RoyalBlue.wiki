@@ -1,6 +1,6 @@
 
-## Quick Start 
-
+## Where to Start 
+Text Book Mania is a web application that is built upon the meteor web framework. If you are not familiar with Meteor please visit their [wiki page](http://docs.meteor.com/#/full/quickstart). If you don't fancy the wiki page, [meteor's](https://www.meteor.com/) website would make a good start to learn about meteor without the overflowing amount of information. 
 
 ## Installation
 
@@ -37,7 +37,7 @@ To sell books click on the Sell Books button or hover your mouse over the naviga
 
 ## Matches
 
-This will give you potential buyers or sellers that are either buying or selling the book you curently have or looking for 
+This will give you potential buyers or sellers that are either buying or selling the book you currently have or looking for 
 
 ## Help
 
