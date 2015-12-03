@@ -4,7 +4,9 @@ Text Book Mania is a web application that is built upon the meteor web framework
 
 ## Installation
 
-Download the system, cd in the app directory, then execute:
+1. Download the system from our [GitHub](http://textbookmania.github.io/RoyalBlue) page
+2. Extract it to your file of your choice
+3. cd in the app directory, then execute: 
 
 ```
 meteor --settings ../config/settings.development.json
