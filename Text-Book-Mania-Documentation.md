@@ -1,10 +1,11 @@
-## What is Textbook mania
+# What is Textbook mania
+Text Book Mania is a way computer science (ICS) students, attending at the University of Hawaii at Manoa (UHM), can exchange their textbooks more easily and more actively. This project is developed as a direct way for ICS students to exhcange their textbook without using other web applcation such as craigslist.
 
 Text Book Mania is a web application that is built upon the meteor web framework. If you are not familiar with Meteor please visit their [wiki page](http://docs.meteor.com/#/full/quickstart). If you don't fancy the wiki page, [meteor's](https://www.meteor.com/) website would make a good start to learn about meteor without the overflowing amount of information. 
 
 Text Book Mania also utilizes the University of Hawaii at Manoa CAS system so an account (MYUH, Laulima, gmail) with University of Hawaii at Manoa is needed to use this application. If you have an account with University of Hawaii at Manoa please proceed to instalation of the application.
 
-## Usage
+# Usage
 
 1. Download the web application from our [GitHub](http://textbookmania.github.io/RoyalBlue) page
 2. Extract it to your local repository directory.
@@ -17,7 +18,7 @@ meteor --settings ../config/settings.development.json
 
 The settings file is needed to provide CAS parameter information. Note that you won't be able to successfully login until you edit the [settings.development.json](https://github.com/ics-software-engineering/meteor-example-uh-cas/blob/master/config/settings.development.json) file to indicate that your UH account should be one of those allowed to login.
 
-## What is Text Book Mania
+# What is Text Book Mania
 First you must sign in using your UHM account. Once you are logged in you will see a large image with six ordered buttons as followed 
 1) Students
 2) Buy Books
@@ -50,4 +51,3 @@ Show new users how to use this web application
 ## Credits
 
 Thanks to Team LightSteelBlue for the Textbook list implementation.  
-
