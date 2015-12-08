@@ -18,6 +18,7 @@ meteor --settings ../config/settings.development.json
 
 The settings file is needed to provide CAS parameter information. Note that you won't be able to successfully login until you edit the [settings.development.json](https://github.com/ics-software-engineering/meteor-example-uh-cas/blob/master/config/settings.development.json) file to indicate that your UH account should be one of those allowed to login.
 
+
 # Credits
 Developing a software implementation is one heck of a ride. There are ups and downs in our journey and we want to commemorate those who helped us along the way to get us Text Book Mania deployed and ready to service UHM ICS students. 
 
