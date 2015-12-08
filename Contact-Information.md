@@ -4,11 +4,11 @@ If you have any questions that is not in the FAQ section. Then you can reach us 
 ### Contact Information
 
 1. Brian Jyriel
-  - Phone
-  - Email   
+  - Email  :
+  - Linkedin : 
 2. Sy Morikawa
-  - Phone
   - Email
+  - Linkedin :
 3. Matthew Yee 
-  - Phone : 956-1234
   - Email : mgy@hawaii.edu
+  - [Linkedin](https://www.linkedin.com/in/matthew-yee-54854290) 
