@@ -30,4 +30,4 @@ To sell books, hover your mouse over the navigation bar "Sell" sections. You wil
 When you create a buy order or sell order you will be matched with students who are looking to purchase the book and has the same requirement or students who are selling the book you are looking for. If the buyer likes what he/she sees then the buyer will accept offer or decline offer.  
 
 ### Help 
-Show new users how to use this web application. Links will be provided that leads to the USER GUIDE of the page. 
+Show new users how to use this web application. Links will be provided that leads to this page. 
