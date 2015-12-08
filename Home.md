@@ -35,7 +35,7 @@ The Buy Books page will list
 
 
 ## Text Books
-Text Books page will bring you to a list of all textbooks use in the Computer Sciece (ICS) mahjor. Each book will be listed with its ISBN and description about the books such as what ICS course will use the desired textbook.  
+Text Books page will bring you to a list of all textbooks use in the Computer Science (ICS) major. Each book will be listed with its ISBN and description about the books such as what ICS course will use the desired textbook.  
 
 
 ## Sell Books
