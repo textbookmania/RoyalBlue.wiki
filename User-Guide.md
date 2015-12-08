@@ -25,7 +25,7 @@ Text Books page will bring you to a list of all textbooks use in the Computer Sc
 To sell books click on the Sell Books button or hover your mouse over the navigation bar "Sell" sections. You will be prompted with a box with text box fields to fill in. These fields are Textbook title, ISBN, condition of the book, price of the book, and amount of the text book you are selling.  
 
 ### Matches
-This will give you potential buyers or sellers that are either buying or selling the book you currently have or looking for 
+When you create a buy order or sell order you will be matched with students who are selling the textbook you set the buy order or sell the  
 
 ### Help 
 Show new users how to use this web application 
