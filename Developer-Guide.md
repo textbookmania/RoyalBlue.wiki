@@ -14,6 +14,8 @@ Text Book Mania is a web application built on Meteor and it is an open source so
 
 # Ban User 
 As Admin you can ban users from Text Book Mania 
+1. 
+2. 
 
 
 
