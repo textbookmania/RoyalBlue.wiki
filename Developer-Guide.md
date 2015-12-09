@@ -7,8 +7,10 @@ Admin users have the ability to remove textbooks from the list and banned user.
 # Developer Privileges
 Text Book Mania is a web application built on Meteor and it is an open source software (OSS). Those who are willing to be admin of the project will be given an optional developer access to the applications code. 
  
-# Editing Textbook 
-1. You hover your mouse over the 
+# Admin Textbook functions
+1. You hover your mouse over the "TextBook" symbol in the navigation bar
+2. click on the symbol 
+3. You will get a drop down menu with list textbook and add textbook. As admin you are able to see the add text book part as the 
 
 #
 
