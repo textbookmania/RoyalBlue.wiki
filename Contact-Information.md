@@ -4,11 +4,11 @@ If you have any questions that is not in the FAQ section. Then you can reach us 
 ### Contact Information
 
 1. Brian Jyriel
-  - Email  :
-  - Linkedin : 
+  - Email  : bjboado@hawaii.edu
+  - Linkedin : https://www.linkedin.com/in/brianboado
 2. Sy Morikawa
-  - Email
+  - Email :
   - Linkedin :
-3. Matthew Yee 
+3. Matthew Yee  
   - Email : mgy@hawaii.edu
   - [Linkedin](https://www.linkedin.com/in/matthew-yee-54854290) 
