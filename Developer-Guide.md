@@ -12,7 +12,8 @@ Text Book Mania is a web application built on Meteor and it is an open source so
 2. click on the symbol 
 3. You will get a drop down menu with list textbook and add textbook. As admin you are able to see the add text book part as the 
 
-#
+# Ban User 
+As Admin you can ban users from Text Book Mania 
 
 
 
