@@ -14,15 +14,31 @@ Text Book Mania is a web application built on Meteor and it is an open source so
 
 # Ban User 
 As Admin you can ban users from Text Book Mania 
-1. 
-2. 
-
 
 # File Structure 
-You have a list of additional functions given to admin users though if you want to develop this product it is best to understand how the web application is set up 
+You have a list of additional functions given to admin users though if you want to develop this product it is best to understand how the web application is set up. The folder or GitHub Repository but the main folder to modifying and adding more pages all lies in the RoyalBlue/app folder
 
-## 
+## App Folder 
+The app folder holds five other sub directory listed below 
+1. client
+2. lib
+3. pages
+4. public
+5. server
 
+### Client 
+This folder contain the Users code for the users to use the web application
 
+### lib 
+This folder will hold the source code that is applied to both client and server.
+
+### pages
+This holds templates of pages that is used such as matches, textbook, etc. 
+
+### public
+This holds files like images used in the web application build 
+
+### server   
+This holds the 
 
  
