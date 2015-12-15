@@ -18,5 +18,11 @@ As Admin you can ban users from Text Book Mania
 2. 
 
 
+# File Structure 
+You have a list of additional functions given to admin users though if you want to develop this product it is best to understand how the web application is set up 
+
+## 
+
+
 
  
